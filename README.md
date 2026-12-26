@@ -29,10 +29,17 @@ Making the platform feel warm and easy to navigate—not like a cluttered spread
 I got a much better feel for structuring multi-screen flows in React (landing → OTP verification → onboarding → dashboard), thinking about fairness and safety right inside a matching algorithm, and designing small accountability features that help two strangers actually follow through.
 
 # What's next for SkillSwap
--Real authentication: Swapping the simulated OTP flow for real authentication (Firebase Auth or Supabase Auth).
--Live cloud database: Moving from localStorage to a live cloud database so real users can match and chat in real time.
--Automated video calls: Connecting the Google Calendar API so the Meet button generates real Google Meet links automatically.
--AI study buddy: Adding an AI agent that helps barter partners learn faster by generating custom homework assignments and quick tests on the fly.
--Leaderboards & points: Ranking people who are learning the same skill and adding a points system to spark healthy competition and keep everyone motivated.
--Gamified UI: Turning the interface into a game-like experience (streaks, levels, badges, and progress bars) so learners actually want to open the app every day.
--Skill-to-action LLM: Integrating an LLM that suggests real-world ideas, mini-projects, and places where users can actually put their newly learned skills to use.
+### Real authentication: 
+Swapping the simulated OTP flow for real authentication (Firebase Auth or Supabase Auth).
+### Live cloud database: 
+Moving from localStorage to a live cloud database so real users can match and chat in real time.
+### Automated video calls: 
+Connecting the Google Calendar API so the Meet button generates real Google Meet links automatically.
+### AI study buddy: 
+Adding an AI agent that helps barter partners learn faster by generating custom homework assignments and quick tests on the fly.
+### Leaderboards & points: 
+Ranking people who are learning the same skill and adding a points system to spark healthy competition and keep everyone motivated.
+### Gamified UI: 
+Turning the interface into a game-like experience (streaks, levels, badges, and progress bars) so learners actually want to open the app every day.
+### Skill-to-action LLM: 
+Integrating an LLM that suggests real-world ideas, mini-projects, and places where users can actually put their newly learned skills to use.
