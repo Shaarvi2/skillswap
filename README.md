@@ -6,13 +6,13 @@ I built SkillSwap around a simple question: what if we traded skills the way we 
 # What it does
 SkillSwap is a skill-bartering web platform built for students, hobbyists, and freelancers who’d rather swap knowledge than pay for another course:
 
-## Start with real people: 
+### Start with real people: 
 A clean landing page with an About Us section, email/phone/Google sign-in with simulated 6-digit OTP verification, and onboarding where you list your real skills and learning goals.
-## Fair matching, not guesswork: 
+### Fair matching, not guesswork: 
 It looks for direct 2-way swaps first. When no direct pair exists, it runs a bounded 3-way cycle search (A teaches B, B teaches C, C teaches A) and spells out who teaches what to whom.
-## A space to actually learn: 
+### A space to actually learn: 
 Once matched, your Current Barter Partner workspace gives you five practical tools—Meet (meeting link sharing), Homework (assigning and checking off tasks), Test (quick quizzes/challenges), Accountability (shared check-ins), and Chat (for anyone who prefers texting over video calls).
-## Clear flow & safety: 
+### Clear flow & safety: 
 Separate tabs for Recommendations, Requests, Exchanges (Lined Up & History), My Skills, Learning Goals, and Safety & Limits (request caps, duplicate suppression, reporting, and blocking).
 
 # How I built it
